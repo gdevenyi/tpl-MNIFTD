@@ -1,0 +1,3 @@
+2.0.0 2026-12-14
+  - Initial TemplateFlow 2.0.0 curation of MNI-FTD templates (5 cohorts: CN133, FTD136, bvFTD70, svFTD36, pnfaFTD30).
+  - Converted canonical MINC2 T1w templates, CSF/GM/WM tissue probability maps (DOI 10.12751/g-node.io75u3), and cohort brain masks (GIN Files/) to RAS+ compressed NIfTI (.nii.gz).

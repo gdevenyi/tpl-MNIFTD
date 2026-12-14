@@ -1,0 +1,97 @@
+{
+  "Authors": [
+    "Dadar M",
+    "Manera AL",
+    "Fonov VS",
+    "Ducharme S",
+    "Collins DL"
+  ],
+  "BIDSVersion": "1.11.0",
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "Description": "Unbiased average T1w templates, brain masks, and tissue probability maps for frontotemporal dementia variants (bvFTD, svFTD, pnfaFTD) and age-matched healthy controls from FTLDNI.",
+  "Identifier": "MNIFTD",
+  "License": "CC0-1.0",
+  "Name": "MNI-FTD Templates: Unbiased Average Templates of Frontotemporal Dementia Variants",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-021-01007-5",
+    "https://doi.org/10.12751/g-node.io75u3",
+    "https://nist.mni.mcgill.ca/mni-ftd-templates/",
+    "https://gin.g-node.org/anamanera/MNI-FTD_Templates"
+  ],
+  "Species": "Homo sapiens",
+  "TemplateFlowVersion": "2.0.0",
+  "Version": "1.0",
+  "cohort": {
+    "1": {
+      "age": [
+        63.94,
+        63.94
+      ],
+      "name": "CN133 (age-matched healthy controls, mean 63.94 +/- 7.56 y)",
+      "samplesize": 133,
+      "sex": "77M/56F",
+      "units": "years"
+    },
+    "2": {
+      "age": [
+        63.34,
+        63.34
+      ],
+      "name": "FTD136 (all frontotemporal dementia, mean 63.34 +/- 7.05 y)",
+      "samplesize": 136,
+      "sex": "79M/57F",
+      "units": "years"
+    },
+    "3": {
+      "age": [
+        61.71,
+        61.71
+      ],
+      "name": "bvFTD70 (behavioral variant FTD, mean 61.71 +/- 6.25 y)",
+      "samplesize": 70,
+      "sex": "44M/26F",
+      "units": "years"
+    },
+    "4": {
+      "age": [
+        62.82,
+        62.82
+      ],
+      "name": "svFTD36 (semantic variant FTD, mean 62.82 +/- 6.26 y)",
+      "samplesize": 36,
+      "sex": "20M/16F",
+      "units": "years"
+    },
+    "5": {
+      "age": [
+        67.76,
+        67.76
+      ],
+      "name": "pnfaFTD30 (progressive nonfluent aphasia FTD, mean 67.76 +/- 7.78 y)",
+      "samplesize": 30,
+      "sex": "15M/15F",
+      "units": "years"
+    }
+  },
+  "res": {
+    "1": {
+      "zooms": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "shape": [
+        193,
+        229,
+        193
+      ],
+      "origin": [
+        -96.0,
+        -132.0,
+        -78.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+cohort_id	description	age_min	age_max	age_units	age_reference	sample_size	sex
+cohort-1	CN133 (age-matched healthy controls, mean 63.94 +/- 7.56 y)	63.94	63.94	years	postnatal	133	77M/56F
+cohort-2	FTD136 (all frontotemporal dementia, mean 63.34 +/- 7.05 y)	63.34	63.34	years	postnatal	136	79M/57F
+cohort-3	bvFTD70 (behavioral variant FTD, mean 61.71 +/- 6.25 y)	61.71	61.71	years	postnatal	70	44M/26F
+cohort-4	svFTD36 (semantic variant FTD, mean 62.82 +/- 6.26 y)	62.82	62.82	years	postnatal	36	20M/16F
+cohort-5	pnfaFTD30 (progressive nonfluent aphasia FTD, mean 67.76 +/- 7.78 y)	67.76	67.76	years	postnatal	30	15M/15F
